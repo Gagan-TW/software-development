@@ -1,0 +1,28 @@
+.header { 
+     display: flex;
+     justify-content: space-between;
+}
+
+.left-section {
+    background-color: lightblue;
+}
+
+.middle-section {
+    background-color: lightpink;
+    display: flex;
+   
+  
+
+}
+
+.search-bar-container {
+    flex: 1;
+    
+   
+   
+}
+.right-section {
+    background-color: lightblue;
+   
+}
+

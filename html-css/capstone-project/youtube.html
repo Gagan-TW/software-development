@@ -7,84 +7,47 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <style>
-        p {
-            margin-top: 0;
-            margin-bottom: 0;
-            font-family: Roboto, Arial, Helvetica, sans-serif;
-        }
-        .thumbnail {
-           
-           width: 100%;
-        
-        }
-
-    
-
-        .search-bar {
-            display: block;
-        
-        }
-
-        .video-preview {
-           
-         
-        }
-
-        .video-maker {
-            display: inline-block;
-            vertical-align: top;
-            
-    
-            
-            
-        }
-        .video-info {
-           
-           
-            margin-top: 0;
-          
-          
-            
-        }
-
-    
-        .profile-pic {
-            width: 40px;
-            
-    
-            border-radius: 500px;
-         
-        }
-
-
-        .video-maker-name, 
-        .video-views {
-            margin-bottom: 4px;
-            font-size: 14px;
-        }
-
-        .video-title {
-
-            margin-bottom: 8px;
-           
-        }
-
-         .horizontal-layout {
-            display: grid;
-            grid-template-columns: 50px 1fr;
-            margin-top: 10px;
-        }
-        .parent-div {
-            display: grid;
-            grid-template-columns: 1fr 1fr 1fr;
-            column-gap: 20px;
-            row-gap: 40px;
-        }
-    </style>
+    <link rel="stylesheet" href="styles/general.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/videos.css">
+    <link rel="stylesheet" href="styles/sidebar.css">
+  
 </head>
 <body>
-    <input class="search-bar" type="text" placeholder="Search">
+    <!-- ===========================
+         HEADER SECTION
+         Contains logo, search, and user icons
+    ============================ -->
+    <div class="header">
+        <!-- LEFT SECTION: Menu + Logo -->
+        <div class="left-section">
+           <img class="hamburger-menu" src="" alt="Logo">
+           <img class="youtube-logo" src="" alt="Menu">
+        </div>
+        <!-- MIDDLE SECTION: Search Bar + Voice Search -->
+        <div class="middle-section">
+            <input class="search-bar" type="text" placeholder="Search">
+        
+            <button class="search-button">
+                <img class="search-icon" src="" alt="">
+            </button>
+  
+            <button class="voice-search-button">
+                <img class="voice-search-icon" src="" alt="">
+            </button>
+        </div>
+        <!-- RIGHT SECTION: Upload, Apps, Notifications, Profile -->
+        <div class="right-section">right
+            <img class="upload-icon" src="" alt="">
+            <img class="youtube-apps-icon" src="" alt="">
+            <img class="notifications-icon" alt="">
+            <img class="user-picture-icon" alt="">
+        </div>
+    </div>
+
+
+
+  
         <div class="parent-div">
             <!--This is first video thumbnail-->
             <div class="video-preview">
@@ -101,7 +64,7 @@
                     <!--This is second horizontal layout-->
                     <div class="video-info">
                         <p class="video-title"><strong>Talking Tech and AI with Google CEO Sundar Pichai!</strong></p>
-                        <p class="video-maker-name">Marques Brownlee &check;</p>
+                        <p class="video-maker-name">Marques Brownlee>
                         <p class="video-views">3.4M views &middot; 6 months ago</p>
                     </div>
                 </div>
@@ -217,5 +180,7 @@ Anything You Can Fit In The Circle I’ll Pay For</strong></p>
             </div> 
 
         </div>
+
+
     </body>
 </html>
