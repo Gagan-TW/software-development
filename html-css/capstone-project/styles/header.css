@@ -5,24 +5,41 @@
 
 .left-section {
     background-color: lightblue;
+    display: flex
 }
 
 .middle-section {
     background-color: lightpink;
-    display: flex;
-   
+    display: flex; 
+}  
   
 
+.search-bar-container {
+   
 }
 
-.search-bar-container {
-    flex: 1;
-    
-   
+.search-bar {
    
 }
+
+.search-button-container {
+    display: flex;
+}
+
+
+
+
+
+.voice-search-button-container {
+    
+    display: flex; 
+    align-items: center;
+    
+}
+
 .right-section {
     background-color: lightblue;
+    display: flex;
    
 }
 
