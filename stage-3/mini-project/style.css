@@ -1,0 +1,42 @@
+
+/*Reset and Best Styles*/
+body {
+    font-family:Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #f7f9fc;
+    color: #333;
+
+}
+
+#header {
+    background-color: #0056b3;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.profile-card {
+    background-color: white;
+    max-width: 400px;
+    margin: 30px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.profile-img {
+    width: 120px;
+    border-radius: 70%;
+    
+}
+
+.name {
+    font-size: 1.5rem;
+    margin: 10px 0 5px;
+}
+
+.bio {
+    font-size: 0.95rem;
+    color: #555;
+}
