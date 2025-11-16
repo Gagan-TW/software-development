@@ -1,0 +1,144 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: rgb(205, 248, 248);
+   
+}
+
+.page-layout {
+    display: flex;
+}
+
+.blogs-part {
+    flex: 3;
+    padding-top: 10px;
+    margin-left: 10px;
+     
+}
+
+.blogs-part p {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 16px;
+    padding: 2px;
+}
+
+.blogs-part article {
+   padding: 20px;
+    border-radius: 10px;
+}
+
+.first-blog-container {
+    background-color: rgb(191, 223, 244);
+    padding-top: 5px;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    
+}
+
+.second-blog-container {
+    background-color: rgb(227, 241, 235);
+    padding-top: 5px;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+}
+
+.sidebar-container {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: lightcyan;
+    flex: 1;
+    padding-left: 5px;
+    height: fit-content;
+    padding-bottom: 20px;
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-left: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-right: 10px;
+    
+}
+
+.sidebar-container h3 {
+    border-bottom: 2px #03242e solid;
+    padding-bottom: 8px;
+}
+
+.sidebar-container ul {
+    list-style: none;
+    padding-left: 0;
+    
+    
+}
+
+.sidebar-container li {
+    margin-bottom: 5px;
+    cursor: pointer;
+    
+}
+
+.sidebar-container li:hover {
+    text-decoration: underline;
+}
+
+.sidebar-container a {
+    text-decoration: none;
+}
+
+
+.first-blog-image {
+    width: 400px;
+    align-items: center;
+    padding: 5px;
+}
+
+.second-blog-image {
+    width: 400px;
+    align-items: center;
+    padding: 5px;
+}
+
+#blog-title {
+    background-color: rgb(26, 26, 84);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.header-links {
+    display: flex;
+    justify-content: center;
+   
+}
+
+.header-links a {
+    text-decoration: none;
+    color: rgb(96, 206, 206);
+    font-weight: bold;
+    font-size: 16px;
+    margin: 0 8px;
+}
+
+.contact-container {
+    padding-top: 5px;
+    display: flex;
+    justify-content: center;
+}
+
+.footer-container {
+    color: white;
+    background-color: rgb(26, 26, 84);
+    padding: 10px;
+    width: 910px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-left: 10px;
+}
+
+.footer-container a {
+    color: white;       
+    text-decoration: none; 
+    margin-right: 40px; 
+    font-size: 16px;
+    display: inline-block;
+    
+}
