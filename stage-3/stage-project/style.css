@@ -13,6 +13,7 @@ body {
     flex: 3;
     padding-top: 10px;
     margin-left: 10px;
+    margin-bottom: 0;
      
 }
 
@@ -20,6 +21,8 @@ body {
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-size: 16px;
     padding: 2px;
+    max-width: 800px;
+    line-height: 1.8;
 }
 
 .blogs-part article {
@@ -115,30 +118,67 @@ body {
     color: rgb(96, 206, 206);
     font-weight: bold;
     font-size: 16px;
-    margin: 0 8px;
+    margin: 0 20px;
 }
 
-.contact-container {
-    padding-top: 5px;
-    display: flex;
-    justify-content: center;
+
+
+.footer-container h3 {
+    display: block;
+    padding: 5px;
+    margin-top: 0;
+    margin-bottom: 10px;
+    text-align: center;
+   
 }
 
 .footer-container {
+    margin-top: 0;
     color: white;
-    background-color: rgb(26, 26, 84);
-    padding: 10px;
-    width: 910px;
+    font-weight: bold;
+    align-items: center;
+    background-color: darkblue;
+    padding-left: 10px;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    margin-left: 10px;
 }
 
-.footer-container a {
-    color: white;       
-    text-decoration: none; 
-    margin-right: 40px; 
-    font-size: 16px;
-    display: inline-block;
+.contact-links a {
+    color: rgb(165, 244, 244);
+    text-decoration: none;
+}
+
+.social-links a {
+    color: rgb(165, 244, 244);
+    text-decoration: none;
+}
+
+.footer-row {
+    display: flex;
+    justify-content: space-between;
+    margin-right: 12px;
+    max-width: 800px;
+    margin: 0 auto;
     
 }
+
+.contact-links {
+    flex: 1;
+   text-align: left;
+   padding-bottom: 5px;
+}
+.social-links {
+
+    flex: 1;
+    text-align: right;
+    margin-right: 10px;
+    padding-bottom: 5px;
+}
+
+.footer-row a {
+     margin-right: 20px;  
+}
+
+
+
+
